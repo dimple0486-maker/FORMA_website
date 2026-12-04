@@ -1,0 +1,30 @@
+{
+  "name": "forma-interior-studio",
+  "private": true,
+  "description": "FORMA — Interior Studio: React frontend, Node.js API gateway, Python intelligence service, PostgreSQL.",
+  "scripts": {
+    "setup": "npm install && npm --prefix frontend install && npm --prefix backend-node install",
+    "db:migrate": "npm --prefix backend-node run db:migrate",
+    "db:seed": "npm --prefix backend-node run db:seed",
+    "admin:create": "npm --prefix backend-node run admin:create --",
+    "dev": "concurrently -k -n web,api,ai -c magenta,cyan,yellow \"npm --prefix frontend run dev\" \"npm --prefix backend-node run dev\" \"npm run dev:intelligence\"",
+    "dev:web": "npm --prefix frontend run dev",
+    "dev:api": "npm --prefix backend-node run dev",
+    "build": "npm --prefix backend-node run build && npm --prefix frontend run build",
+    "test": "npm --prefix backend-node test && npm run test:python",
+    "test:e2e": "node e2e/interactions.mjs",
+    "test:e2e:admin": "node e2e/admin.mjs",
+    "screens": "node e2e/screenshots.mjs",
+    "setup:python": "cd backend-python && py -3.13 -m venv .venv && .venv/Scripts/python -m pip install -r requirements-dev.txt",
+    "dev:intelligence": "cd backend-python && .venv/Scripts/python -m uvicorn app.main:app --host 127.0.0.1 --port 8000 --reload",
+    "test:python": "cd backend-python && .venv/Scripts/python -m pytest -q",
+    "build:spa": "npm --prefix backend-node run build && npm --prefix frontend run build:spa"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "concurrently": "^10.0.7",
+    "cross-env": "^10.1.0",
+    "lighthouse": "^13.6.0",
+    "playwright": "^1.65.2"
+  }
+}

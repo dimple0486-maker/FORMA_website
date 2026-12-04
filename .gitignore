@@ -1,0 +1,13 @@
+node_modules/
+.env
+*.local
+dist/
+__pycache__/
+.venv/
+uploads/
+uploads-test/
+e2e/screenshots/
+frontend/dist/
+backend-node/dist/
+e2e/lighthouse/
+frontend/dist-ssr/

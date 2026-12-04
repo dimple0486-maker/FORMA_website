@@ -1,0 +1,174 @@
+@import '@fontsource/cormorant-garamond/latin-300.css';
+@import '@fontsource/cormorant-garamond/latin-300-italic.css';
+@import '@fontsource/cormorant-garamond/latin-400.css';
+@import '@fontsource/cormorant-garamond/latin-400-italic.css';
+@import '@fontsource/manrope/latin-400.css';
+@import '@fontsource/manrope/latin-500.css';
+@import '@fontsource/manrope/latin-600.css';
+@import 'tailwindcss';
+
+/* ───────────────────────── FORMA design tokens ─────────────────────────
+   Mirrors the Figma file "FORMA — Design System" (colour + type styles). */
+@theme {
+  --color-ivory: #f5f2ec;
+  --color-charcoal: #242421;
+  --color-taupe: #b5a99a;
+  /* Accessible taupe for TEXT on light surfaces (4.8:1 on ivory, 5.4:1 on white). */
+  --color-taupe-ink: #75695b;
+  --color-stone: #d5d0c7;
+  --color-olive: #535749;
+  --color-white: #ffffff;
+  --color-ink-muted: #6b675f;
+  --color-sand: #ebe6dd;
+  --color-danger: #9a3b2e;
+
+  --font-display: 'Cormorant Garamond', 'Cormorant', Didot, Georgia, serif;
+  --font-sans: 'Manrope', 'Helvetica Neue', Arial, sans-serif;
+
+  --ease-out-soft: cubic-bezier(0.25, 1, 0.5, 1);
+  --ease-in-out-soft: cubic-bezier(0.75, 0, 0.25, 1);
+
+  --breakpoint-3xl: 1920px;
+}
+
+@layer base {
+  html {
+    background: var(--color-ivory);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+  body {
+    @apply bg-ivory font-sans text-charcoal;
+    font-size: 16px;
+    line-height: 1.7;
+  }
+  ::selection {
+    background: var(--color-olive);
+    color: var(--color-ivory);
+  }
+  :focus-visible {
+    outline: 1px solid currentColor;
+    outline-offset: 4px;
+  }
+  img {
+    user-select: none;
+  }
+}
+
+/* Editorial type scale (fluid). Names match Figma text styles. */
+@utility type-display-xl {
+  font-family: var(--font-display);
+  font-weight: 300;
+  font-size: clamp(3.5rem, 1.6rem + 8.2vw, 10.5rem);
+  line-height: 0.92;
+  letter-spacing: -0.025em;
+}
+@utility type-display-l {
+  font-family: var(--font-display);
+  font-weight: 300;
+  font-size: clamp(3rem, 1.8rem + 5vw, 7.5rem);
+  line-height: 0.95;
+  letter-spacing: -0.02em;
+}
+@utility type-h1 {
+  font-family: var(--font-display);
+  font-weight: 300;
+  font-size: clamp(2.35rem, 1.6rem + 3vw, 4.5rem);
+  line-height: 1.02;
+  letter-spacing: -0.015em;
+}
+@utility type-h2 {
+  font-family: var(--font-display);
+  font-weight: 300;
+  font-size: clamp(1.9rem, 1.5rem + 1.6vw, 3rem);
+  line-height: 1.06;
+  letter-spacing: -0.01em;
+}
+@utility type-h3 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(1.45rem, 1.3rem + 0.6vw, 1.875rem);
+  line-height: 1.15;
+  letter-spacing: -0.005em;
+}
+@utility type-lead {
+  font-size: clamp(1.0625rem, 1rem + 0.3vw, 1.25rem);
+  line-height: 1.6;
+}
+@utility type-label {
+  font-family: var(--font-sans);
+  font-weight: 500;
+  font-size: 0.6875rem;
+  line-height: 1.4;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+@utility type-index {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 400;
+  font-size: 1.25rem;
+  line-height: 1.2;
+}
+
+/* Grid container with fluid gutter */
+@utility container-forma {
+  width: 100%;
+  margin-inline: auto;
+  max-width: 1680px;
+  padding-inline: clamp(1.25rem, 0.5rem + 3.2vw, 3rem);
+}
+
+@utility hairline-t {
+  border-top: 1px solid color-mix(in oklab, var(--color-taupe) 70%, transparent);
+}
+
+/* Above-the-fold entrances: pure CSS so prerendered HTML is visible and animated
+   from the very first paint (no waiting for JavaScript). Delay via --d. */
+@keyframes forma-rise {
+  from { transform: translateY(110%); }
+  to { transform: none; }
+}
+@keyframes forma-fade-up {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes forma-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.anim-rise { animation: forma-rise 1.2s cubic-bezier(0.16, 1, 0.3, 1) var(--d, 0s) both; }
+.anim-fade-up { animation: forma-fade-up 0.9s cubic-bezier(0.25, 1, 0.5, 1) var(--d, 0s) both; }
+.anim-fade { animation: forma-fade 0.8s ease-out var(--d, 0s) both; }
+
+/* Lenis smooth scroll */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+/* Skeleton shimmer */
+@keyframes forma-shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+.skeleton {
+  background: linear-gradient(90deg, var(--color-sand) 25%, #f1ede6 50%, var(--color-sand) 75%);
+  background-size: 200% 100%;
+  animation: forma-shimmer 1.6s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

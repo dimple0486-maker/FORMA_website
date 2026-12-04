@@ -1,0 +1,232 @@
+{
+  "_note": "Seed content for FORMA. All projects and testimonials are SAMPLE concept studies for demonstration (isSample: true) and are shown on the site with a 'Concept study' label. Photography: Pexels (free licence, https://www.pexels.com/license/).",
+  "categories": [
+    { "slug": "residential", "name": "Residential Interiors", "sortOrder": 1 },
+    { "slug": "luxury-apartments", "name": "Luxury Apartments", "sortOrder": 2 },
+    { "slug": "villas", "name": "Villas", "sortOrder": 3 },
+    { "slug": "commercial", "name": "Commercial Spaces", "sortOrder": 4 },
+    { "slug": "hospitality", "name": "Hospitality", "sortOrder": 5 },
+    { "slug": "minimalist", "name": "Minimalist Interiors", "sortOrder": 6 }
+  ],
+  "projects": [
+    {
+      "slug": "casa-alba",
+      "title": "Casa Alba",
+      "category": "villas",
+      "location": "Alibag, Maharashtra",
+      "year": 2025,
+      "areaSqft": 7800,
+      "featured": true,
+      "sortOrder": 1,
+      "summary": "A cliff-edge weekend villa opened entirely to the sea, built around a double-height living hall and a sunken conversation pit.",
+      "description": "Casa Alba was conceived as a house that disappears into its horizon. A twelve-metre glazed wall frames the Arabian Sea, while a sunken lounge carved into the travertine floor keeps conversation low and close. Upstairs, bedrooms step back behind deep reveals so that every room receives the view without the glare.",
+      "concept": "Horizon first. Every sightline, from the entrance threshold to the bath, was drawn to land on the water. Materials were kept pale and mineral so the sea and sky supply the colour.",
+      "materials": ["Honed travertine floors", "Book-matched Calacatta fireplace wall", "Smoked oak joinery", "Bouclé and linen upholstery", "Brushed-brass pendant cluster"],
+      "images": [
+        { "url": "https://images.pexels.com/photos/31817155/pexels-photo-31817155.jpeg", "alt": "Double-height living room with sunken lounge facing the sea" },
+        { "url": "https://images.pexels.com/photos/31817163/pexels-photo-31817163.jpeg", "alt": "Living hall with stone fireplace wall and glazed facade" },
+        { "url": "https://images.pexels.com/photos/31817164/pexels-photo-31817164.jpeg", "alt": "View down into the living hall from the mezzanine" },
+        { "url": "https://images.pexels.com/photos/31817153/pexels-photo-31817153.jpeg", "alt": "Primary suite with freestanding bath and sea view" },
+        { "url": "https://images.pexels.com/photos/31817166/pexels-photo-31817166.jpeg", "alt": "Shaded terrace dining under a timber pergola" },
+        { "url": "https://images.pexels.com/photos/31817157/pexels-photo-31817157.jpeg", "alt": "Villa exterior and infinity pool at dusk" }
+      ]
+    },
+    {
+      "slug": "the-cloud-room",
+      "title": "The Cloud Room",
+      "category": "luxury-apartments",
+      "location": "Worli, Mumbai",
+      "year": 2024,
+      "areaSqft": 2600,
+      "featured": true,
+      "sortOrder": 2,
+      "summary": "A soft, plaster-walled apartment where every surface diffuses the harsh coastal light into something gentle.",
+      "description": "The brief was a refuge forty floors above the city. We replaced glossy developer finishes with hand-troweled lime plaster, layered sheer linen across the full-height glazing and anchored each room with one sculptural piece of furniture.",
+      "concept": "Diffusion. Light is filtered three times: by the linen, by the textured walls and by the matte floor, so the apartment glows rather than glares.",
+      "materials": ["Lime plaster walls in warm clay", "Sheer Belgian linen", "Bouclé cloud sofa", "Smoked glass side tables", "Dried pampas and palm arrangements"],
+      "images": [
+        { "url": "https://images.pexels.com/photos/29383009/pexels-photo-29383009.jpeg", "alt": "Cloud sofa against a lime-plaster wall" },
+        { "url": "https://images.pexels.com/photos/29383010/pexels-photo-29383010.jpeg", "alt": "Living room with lounge chairs and dried palms in warm light" },
+        { "url": "https://images.pexels.com/photos/30183860/pexels-photo-30183860.jpeg", "alt": "Pair of sculptural lounge chairs by linen curtains" },
+        { "url": "https://images.pexels.com/photos/30183859/pexels-photo-30183859.jpeg", "alt": "Reading corner with round table and floor lamp" }
+      ]
+    },
+    {
+      "slug": "atelier-sol",
+      "title": "Atelier Sol",
+      "category": "residential",
+      "location": "Indiranagar, Bengaluru",
+      "year": 2025,
+      "areaSqft": 3400,
+      "featured": true,
+      "sortOrder": 3,
+      "summary": "A sun-drenched family home where long shadows and curved forms do the decorating.",
+      "description": "Atelier Sol is a renovation of a 1990s bungalow for a ceramicist and her family. We opened the plan towards the west, added a deep window seat and replaced partition walls with sculptural, curved built-ins that catch the afternoon light.",
+      "concept": "Let the sun draw. We planned furniture positions around the shadow patterns of a December afternoon, so the house changes character hour by hour.",
+      "materials": ["Travertine-effect mineral paint", "Low curved sofa in oat wool", "Raw-edge stone coffee table", "Terrazzo window seat", "Handmade ceramics by the client"],
+      "images": [
+        { "url": "https://images.pexels.com/photos/28576394/pexels-photo-28576394.jpeg", "alt": "Curved sofa and stone table in afternoon sun" },
+        { "url": "https://images.pexels.com/photos/30183861/pexels-photo-30183861.jpeg", "alt": "Plinth with ceramic vase beside linen curtains" },
+        { "url": "https://images.pexels.com/photos/8251592/pexels-photo-8251592.jpeg", "alt": "Dried stems in a stone vase beneath an abstract print" },
+        { "url": "https://images.pexels.com/photos/5825576/pexels-photo-5825576.jpeg", "alt": "Linen sofa corner with a timber stump side table" }
+      ]
+    },
+    {
+      "slug": "maison-terre",
+      "title": "Maison Terre",
+      "category": "hospitality",
+      "location": "Assagao, Goa",
+      "year": 2025,
+      "areaSqft": 4200,
+      "featured": true,
+      "sortOrder": 4,
+      "summary": "A forty-cover restaurant and library lounge built from terracotta, reclaimed teak and hand-troweled lime.",
+      "description": "Maison Terre occupies a restored Portuguese-era house. Arched timber screens divide the dining room into intimate bays, a long communal table runs beneath a lowered ceiling, and a library lounge with a fireplace hosts guests before and after dinner.",
+      "concept": "Warm by day, glowing by night. Every light source sits below eye level, so the room is lit by tables and lamps rather than ceilings.",
+      "materials": ["Reclaimed teak arched screens", "Block-printed upholstery", "Hand-troweled lime walls", "Antique Persian rugs", "Blackened-steel table lamps"],
+      "images": [
+        { "url": "https://images.pexels.com/photos/31080809/pexels-photo-31080809.jpeg", "alt": "Communal dining table framed by arched teak screens" },
+        { "url": "https://images.pexels.com/photos/31080808/pexels-photo-31080808.jpeg", "alt": "Lounge with fireplace and leather armchairs" },
+        { "url": "https://images.pexels.com/photos/31080810/pexels-photo-31080810.jpeg", "alt": "Library lounge with curved bookshelves" },
+        { "url": "https://images.pexels.com/photos/31080807/pexels-photo-31080807.jpeg", "alt": "Detail of books and objects on a dining table" }
+      ]
+    },
+    {
+      "slug": "white-arch-house",
+      "title": "The White Arch House",
+      "category": "minimalist",
+      "location": "Koregaon Park, Pune",
+      "year": 2024,
+      "areaSqft": 2100,
+      "featured": false,
+      "sortOrder": 5,
+      "summary": "A gallery-like apartment of carved arches, deep niches and a single, perfectly placed chair.",
+      "description": "For a collector of small ceramics, we carved the apartment's thick walls into a sequence of arches and display niches. Everything is white so that each object, and the shifting daylight, becomes the subject.",
+      "concept": "Subtraction. Rather than adding furniture, we carved space out of the walls to hold life's objects.",
+      "materials": ["Seamless microcement", "Carved plaster niches", "Bleached oak floors", "Hidden linear lighting", "Vintage leather armchair"],
+      "images": [
+        { "url": "https://images.pexels.com/photos/6615806/pexels-photo-6615806.jpeg", "alt": "Armchair beneath a carved arch and circular niche" },
+        { "url": "https://images.pexels.com/photos/6615807/pexels-photo-6615807.jpeg", "alt": "Wall of carved display niches holding ceramics" },
+        { "url": "https://images.pexels.com/photos/6615804/pexels-photo-6615804.jpeg", "alt": "Arched doorway and stepped fireplace in white plaster" },
+        { "url": "https://images.pexels.com/photos/6615808/pexels-photo-6615808.jpeg", "alt": "Arched passage with a small brass side table" }
+      ]
+    },
+    {
+      "slug": "concrete-and-oak-house",
+      "title": "Concrete & Oak House",
+      "category": "residential",
+      "location": "Jubilee Hills, Hyderabad",
+      "year": 2023,
+      "areaSqft": 5600,
+      "featured": false,
+      "sortOrder": 6,
+      "summary": "An architectural family home of board-marked concrete, floating oak stairs and a kitchen built like furniture.",
+      "description": "The structure was left honest: concrete walls and ceilings are exposed, then warmed with continuous oak joinery. The kitchen island reads as a single carved block, and a cantilevered stair turns circulation into sculpture.",
+      "concept": "Honest structure, warm hands. Every concrete surface is met by something the body touches in wood.",
+      "materials": ["Exposed architectural concrete", "Cantilevered oak treads", "Oak-veneer kitchen joinery", "Large-format porcelain floors", "Frameless glass balustrades"],
+      "images": [
+        { "url": "https://images.pexels.com/photos/7031573/pexels-photo-7031573.jpeg", "alt": "Open-plan ground floor with concrete ceiling and pendant" },
+        { "url": "https://images.pexels.com/photos/7031582/pexels-photo-7031582.jpeg", "alt": "Kitchen with oak island and concrete column" },
+        { "url": "https://images.pexels.com/photos/7031583/pexels-photo-7031583.jpeg", "alt": "Floating oak stair against a concrete wall" },
+        { "url": "https://images.pexels.com/photos/7031571/pexels-photo-7031571.jpeg", "alt": "Bathroom with freestanding tub and stone-textured walls" }
+      ]
+    },
+    {
+      "slug": "skyline-residence",
+      "title": "Skyline Residence",
+      "category": "luxury-apartments",
+      "location": "Bandra West, Mumbai",
+      "year": 2024,
+      "areaSqft": 3100,
+      "featured": false,
+      "sortOrder": 7,
+      "summary": "A quiet, hotel-calm apartment for a frequently travelling couple, finished in ivory, linen and pale oak.",
+      "description": "The clients wanted to come home to the feeling of a great hotel suite. We simplified the plan, concealed all storage behind full-height panelled joinery and kept the palette to four materials.",
+      "concept": "Four materials, nothing more. Ivory plaster, pale oak, linen and brushed nickel, repeated with discipline.",
+      "materials": ["Upholstered linen headboards", "Full-height panelled wardrobes", "Pale oak floors", "Brushed-nickel fittings", "Sheer motorised curtains"],
+      "images": [
+        { "url": "https://images.pexels.com/photos/33197278/pexels-photo-33197278.jpeg", "alt": "Bedroom with upholstered headboard and white linen" },
+        { "url": "https://images.pexels.com/photos/33197284/pexels-photo-33197284.jpeg", "alt": "Bedroom with city view through full-height windows" },
+        { "url": "https://images.pexels.com/photos/33197283/pexels-photo-33197283.jpeg", "alt": "Guest bedroom with sheer curtains" },
+        { "url": "https://images.pexels.com/photos/33197280/pexels-photo-33197280.jpeg", "alt": "Living room corner with dried pampas in a silver vase" }
+      ]
+    },
+    {
+      "slug": "basalt-apartment",
+      "title": "Basalt Apartment",
+      "category": "luxury-apartments",
+      "location": "Ballygunge, Kolkata",
+      "year": 2022,
+      "areaSqft": 1900,
+      "featured": false,
+      "sortOrder": 8,
+      "summary": "A moody city apartment in graphite and basalt, punctuated by a single terracotta-red kitchen wall.",
+      "description": "Designed for a night-owl architect, Basalt embraces darkness. Graphite walls, a monolithic stone cooking block and black-veined marble in the bath are lifted by warm oak floors and one bold wall of terracotta lacquer.",
+      "concept": "Darkness as comfort. A low-light palette that makes evenings feel enveloping rather than gloomy.",
+      "materials": ["Leathered basalt cooking block", "Nero Marquina marble", "Terracotta lacquered joinery", "Warm oak flooring", "Graphite limewash"],
+      "images": [
+        { "url": "https://images.pexels.com/photos/7031213/pexels-photo-7031213.jpeg", "alt": "Stone cooking block with terracotta lacquered wall" },
+        { "url": "https://images.pexels.com/photos/7031206/pexels-photo-7031206.jpeg", "alt": "Open living and kitchen in graphite and oak" },
+        { "url": "https://images.pexels.com/photos/7031207/pexels-photo-7031207.jpeg", "alt": "Bedroom with graphite wall and pendant lights" },
+        { "url": "https://images.pexels.com/photos/7031215/pexels-photo-7031215.jpeg", "alt": "Bathroom with black marble and timber vanity" }
+      ]
+    },
+    {
+      "slug": "the-linen-suites",
+      "title": "The Linen Suites",
+      "category": "residential",
+      "location": "Boat Club Road, Chennai",
+      "year": 2024,
+      "areaSqft": 2400,
+      "featured": false,
+      "sortOrder": 9,
+      "summary": "Three bedroom suites reworked as calm, layered retreats in sand, linen and wood.",
+      "description": "Working within an existing bungalow, we redesigned three bedroom suites, each with integrated wardrobes, a dressing niche and layered lighting. Every suite was resolved first in photoreal 3D, then built with almost no site changes.",
+      "concept": "Design it twice, build it once. The suites were fully visualised before a single panel was cut.",
+      "materials": ["Fluted oak wall panelling", "Stone-grey linen bedding", "Bronze-glass wardrobe fronts", "Wool area rugs", "Integrated LED coves"],
+      "images": [
+        { "url": "https://images.pexels.com/photos/12277294/pexels-photo-12277294.jpeg", "alt": "Bedroom suite with panelled wall and layered bedding" },
+        { "url": "https://images.pexels.com/photos/12277296/pexels-photo-12277296.jpeg", "alt": "Bedroom suite with ottoman and sheer curtains" },
+        { "url": "https://images.pexels.com/photos/12277292/pexels-photo-12277292.jpeg", "alt": "Bedroom with round mirror and dressing desk" },
+        { "url": "https://images.pexels.com/photos/12277283/pexels-photo-12277283.jpeg", "alt": "Bedroom with timber wall and bedside lamp" }
+      ]
+    },
+    {
+      "slug": "studio-meridian",
+      "title": "Studio Meridian",
+      "category": "commercial",
+      "location": "Cyber City, Gurugram",
+      "year": 2023,
+      "areaSqft": 9500,
+      "featured": false,
+      "sortOrder": 10,
+      "summary": "A light-filled workplace for a sixty-person design consultancy, organised around a long walnut spine.",
+      "description": "A continuous walnut storage wall runs the length of the floor, organising teams, hiding services and acoustically softening the open plan. Desks sit in the daylight; meeting rooms and focus booths sit in the core.",
+      "concept": "One gesture. A single, continuous piece of joinery that holds everything a studio needs.",
+      "materials": ["Walnut-veneer storage spine", "Engineered timber flooring", "Acoustic felt ceiling baffles", "Powder-coated steel desks", "Indoor planting"],
+      "images": [
+        { "url": "https://images.pexels.com/photos/33827333/pexels-photo-33827333.jpeg", "alt": "Open-plan office with walnut storage wall and sunlit desks" },
+        { "url": "https://images.pexels.com/photos/33827332/pexels-photo-33827332.jpeg", "alt": "Workstations beside the walnut spine" },
+        { "url": "https://images.pexels.com/photos/33827334/pexels-photo-33827334.jpeg", "alt": "Team area with integrated storage and plants" },
+        { "url": "https://images.pexels.com/photos/8606292/pexels-photo-8606292.jpeg", "alt": "Private office with timber desk" }
+      ]
+    }
+  ],
+  "services": [
+    { "slug": "complete-home-interiors", "name": "Complete Home Interiors", "sortOrder": 1, "summary": "Concept to keys — architecture, joinery, lighting and styling for the whole home.", "description": "We take a home from empty shell to lived-in sanctuary. One team handles spatial planning, civil changes, custom joinery, lighting design, furniture, art and final styling, so the result feels authored rather than assembled.", "deliverables": ["Spatial concept & layouts", "Custom joinery design", "Lighting & electrical plans", "Furniture, art and styling"], "image": "https://images.pexels.com/photos/29383010/pexels-photo-29383010.jpeg" },
+    { "slug": "living-room-design", "name": "Living Room Design", "sortOrder": 2, "summary": "Rooms for gathering, reading and doing nothing at all — composed around light and conversation.", "description": "We plan living rooms around how you actually gather: the number of guests, where the light falls at 6 pm, where the television should and should not be. Then we layer seating, rugs, lighting and art into a calm composition.", "deliverables": ["Furniture layout options", "Seating & upholstery selection", "Lighting scheme", "Art and object curation"], "image": "https://images.pexels.com/photos/29383009/pexels-photo-29383009.jpeg" },
+    { "slug": "bedroom-design", "name": "Bedroom Design", "sortOrder": 3, "summary": "Restful suites with integrated storage, layered textiles and lighting made for evenings.", "description": "Bedrooms should switch off the day. We design integrated wardrobes and dressing areas, specify bedding and window treatments for true darkness, and plan lighting you can control from the bed.", "deliverables": ["Wardrobe & dressing design", "Bed and headboard design", "Blackout & sheer layering", "Bedside lighting plan"], "image": "https://images.pexels.com/photos/33197278/pexels-photo-33197278.jpeg" },
+    { "slug": "kitchen-design", "name": "Kitchen Design", "sortOrder": 4, "summary": "Stone, timber and considered storage, planned around how you actually cook.", "description": "From a compact city galley to a show kitchen with a scullery behind, we design kitchens around your cooking habits — workflow, appliance integration, ventilation and storage — finished in materials that improve with use.", "deliverables": ["Workflow & storage planning", "Appliance integration", "Stone and finish selection", "Shop drawings for fabrication"], "image": "https://images.pexels.com/photos/20036481/pexels-photo-20036481.jpeg" },
+    { "slug": "bathroom-design", "name": "Bathroom Design", "sortOrder": 5, "summary": "Spa-like bathrooms in stone and timber, detailed down to the last drain.", "description": "We treat bathrooms as daily rituals. Waterproofing, falls and drainage are resolved with the same care as the stone, sanitaryware and lighting, so they stay beautiful for decades.", "deliverables": ["Layout & wet-zone planning", "Stone and tile detailing", "Sanitaryware & fittings", "Mirror and vanity lighting"], "image": "https://images.pexels.com/photos/29631655/pexels-photo-29631655.jpeg" },
+    { "slug": "office-interiors", "name": "Office Interiors", "sortOrder": 6, "summary": "Workplaces that help teams focus, meet and host — without feeling corporate.", "description": "We design studios, offices and showrooms that express a brand through space. Acoustics, daylight, storage and meeting needs are planned with your team before a single finish is chosen.", "deliverables": ["Workplace strategy & zoning", "Acoustic & lighting design", "Custom workstations & storage", "Brand-led material palette"], "image": "https://images.pexels.com/photos/33827333/pexels-photo-33827333.jpeg" },
+    { "slug": "space-planning", "name": "Space Planning", "sortOrder": 7, "summary": "Layouts that make light, movement and privacy work before anything is bought.", "description": "Good interiors start with good plans. We test multiple layouts against your routines, furniture and future needs, resolving circulation, storage and privacy before design development begins.", "deliverables": ["Measured survey", "Two to three layout options", "Furniture placement plans", "Circulation & storage analysis"], "image": "https://images.pexels.com/photos/5292240/pexels-photo-5292240.jpeg" },
+    { "slug": "3d-visualization", "name": "3D Visualization", "sortOrder": 8, "summary": "Photoreal views of every room so decisions are made with confidence.", "description": "See your home before it is built. We produce photoreal renderings and walkthrough views of each space so materials, proportions and lighting are agreed before work starts on site.", "deliverables": ["Photoreal room renderings", "Material & lighting studies", "Revisions until approval", "Walkthrough views on request"], "image": "https://images.pexels.com/photos/12277296/pexels-photo-12277296.jpeg" },
+    { "slug": "furniture-material-selection", "name": "Furniture & Material Selection", "sortOrder": 9, "summary": "Curated stone, timber, fabric and furniture — sourced, sampled and specified for you.", "description": "We build a physical material board for every project and source furniture from Indian craftspeople and international makers, with clear specifications, lead times and costs for each item.", "deliverables": ["Physical sample boards", "Furniture sourcing & custom pieces", "Specification schedules", "Procurement tracking"], "image": "https://images.pexels.com/photos/6583355/pexels-photo-6583355.jpeg" },
+    { "slug": "turnkey-interior-solutions", "name": "Turnkey Interior Solutions", "sortOrder": 10, "summary": "One contract, one team — we manage trades, timelines and handover.", "description": "For clients who want a single point of responsibility, we deliver the entire project: design, procurement, site execution with our vetted contractors, quality checks and a styled handover, on an agreed timeline and budget.", "deliverables": ["Fixed scope & budget", "Site supervision & reporting", "Vendor & trade management", "Snagging and styled handover"], "image": "https://images.pexels.com/photos/7031573/pexels-photo-7031573.jpeg" }
+  ],
+  "testimonials": [
+    { "quote": "They listened more than they spoke. A year on, the house still feels like the calmest version of us.", "author": "Ananya & Rohan M.", "context": "Residence · Bengaluru", "projectSlug": "atelier-sol", "sortOrder": 1 },
+    { "quote": "FORMA gave our restaurant a soul. Guests photograph the room before they photograph the food.", "author": "Karan D.", "context": "Hospitality · Goa", "projectSlug": "maison-terre", "sortOrder": 2 },
+    { "quote": "The 3D views were so precise that the finished suites looked exactly like the renderings — down to the shadows.", "author": "Meera S.", "context": "Residence · Chennai", "projectSlug": "the-linen-suites", "sortOrder": 3 }
+  ]
+}
