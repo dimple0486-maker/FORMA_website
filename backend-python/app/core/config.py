@@ -18,6 +18,12 @@ class Settings(BaseSettings):
     @field_validator("database_url")
     @classmethod
     def _postgres_only(cls, v: str) -> str:
+        # Hosting platforms (e.g. Render) hand out postgres:// or postgresql:// URLs;
+        # point SQLAlchemy at the psycopg 3 driver that is actually installed.
+        if v.startswith("postgres://"):
+            v = "postgresql://" + v[len("postgres://") :]
+        if v.startswith("postgresql://"):
+            v = "postgresql+psycopg://" + v[len("postgresql://") :]
         if not v.startswith("postgresql"):
             raise ValueError("DATABASE_URL must be a postgresql+psycopg:// URL")
         return v

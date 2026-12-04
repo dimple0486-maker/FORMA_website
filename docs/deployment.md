@@ -9,6 +9,27 @@ instead of systemd.
 > systemd and backup configurations below are reference configurations — review them for
 > your server before use.
 
+## Quick option · Render (Docker, no server to manage)
+
+`render.yaml` + `Dockerfile` + `deploy/start.sh` deploy everything as **one container**
+(website + Node API public; Python service on 127.0.0.1 only) plus a managed PostgreSQL.
+
+1. Render dashboard → **New → Blueprint** → pick this GitHub repository.
+2. Fill in `ADMIN_EMAIL` and `ADMIN_PASSWORD` (12+ chars, upper + lower case, a number);
+   `STUDIO_EMAIL` / `WHATSAPP_NUMBER` are optional. `JWT_SECRET` is generated.
+3. Apply. Each start runs migrations, loads sample content (never overwriting edits),
+   creates the owner account if it does not exist, then prerenders pages from live data.
+
+Notes:
+- The site URL comes from Render's `RENDER_EXTERNAL_URL`. With a custom domain, set
+  `PUBLIC_SITE_URL`, `CORS_ORIGINS` and `VITE_SITE_URL` to it and redeploy.
+- Python shares the app's database user (Render creates one); its connections are forced
+  `default_transaction_read_only`. The separate `forma_readonly` role applies to the VPS setup below.
+- **Free tier limits:** the service sleeps after ~15 min idle (first visit then takes 30–60 s),
+  the free database expires after 30 days, and the disk is temporary — images uploaded in
+  the dashboard are lost on restart. For real use choose a paid instance + database and
+  attach a persistent disk at `/app/backend-node/uploads`.
+
 ## Topology
 
 ```

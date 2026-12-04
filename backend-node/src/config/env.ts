@@ -42,7 +42,16 @@ const schema = z.object({
   IP_HASH_SALT: optionalString,
 })
 
-const parsed = schema.safeParse(process.env)
+// On Render, the service's public URL is provided as RENDER_EXTERNAL_URL; use it as the
+// site URL / allowed origin unless they are set explicitly (e.g. once a custom domain is added).
+const source: Record<string, string | undefined> = { ...process.env }
+const platformUrl = source.RENDER_EXTERNAL_URL?.trim()
+if (platformUrl) {
+  if (!source.PUBLIC_SITE_URL?.trim()) source.PUBLIC_SITE_URL = platformUrl
+  if (!source.CORS_ORIGINS?.trim()) source.CORS_ORIGINS = platformUrl
+}
+
+const parsed = schema.safeParse(source)
 if (!parsed.success) {
   const issues = parsed.error.issues.map((i) => `  • ${i.path.join('.')}: ${i.message}`).join('\n')
   // eslint-disable-next-line no-console

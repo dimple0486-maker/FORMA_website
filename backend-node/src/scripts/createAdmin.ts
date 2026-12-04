@@ -16,6 +16,8 @@ const { values } = parseArgs({
     email: { type: 'string' },
     name: { type: 'string' },
     role: { type: 'string', default: 'owner' },
+    // Used by the deploy start script: create the account once, never reset it on later restarts.
+    'if-missing': { type: 'boolean', default: false },
   },
 })
 
@@ -27,6 +29,14 @@ async function main() {
     throw new Error('Usage: npm run admin:create -- --email you@studio.in --name "Your Name" [--role owner|admin|editor]')
   }
   if (!['owner', 'admin', 'editor'].includes(role)) throw new Error('role must be owner, admin or editor')
+
+  if (values['if-missing']) {
+    const existing = await pool.query('SELECT 1 FROM users WHERE email = $1', [email])
+    if (existing.rowCount) {
+      console.log(`Account ${email} already exists; leaving it unchanged.`)
+      return
+    }
+  }
 
   const provided = process.env.ADMIN_PASSWORD
   const password = provided ?? `${randomBytes(12).toString('base64url')}A7`
